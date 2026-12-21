@@ -1,5 +1,5 @@
 {% set name = "pynmeagps" %}
-{% set version = "1.2.1" %}
+{% set version = "1.2.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pynmeagps-{{ version }}.tar.gz
-  sha256: 0310de1e2d7c96dc76b3fe22e2938aeadb5ea515963c8ba681d9ad0c555228fe
+  sha256: 664b9a77bea7bbcdcdd0654e8d0f7d72f3f6683c6d26c69f8e41ff1349ec7649
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
